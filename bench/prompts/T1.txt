@@ -1,0 +1,1 @@
+Read only inventory/models.py and inventory/pricing.py. Write a 5-bullet summary of what they do to NOTES.md. Do not open other files or run commands besides what is needed to read and write those files.

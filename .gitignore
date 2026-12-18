@@ -1,0 +1,10 @@
+.DS_Store
+__pycache__/
+.pytest_cache/
+bench/.venv/
+# Rebuilt by bench/setup_fixture.sh from bench/fixture_src
+bench/fixture/
+# Per-event usage history: personal, kept local (rebuilt by extract_history.py)
+data/history.csv
+# Working notes for the assistant, not for readers
+docs/

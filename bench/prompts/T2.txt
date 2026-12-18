@@ -1,0 +1,1 @@
+Implement merge_intervals in intervals/__init__.py so all tests in tests/test_intervals.py pass. Do not modify the tests. Run pytest to confirm.
